@@ -1,8 +1,8 @@
 # The Topic
-
+Secure, Convenient, and module Telehealth App
 
 # Overview
-
+An mobile app that meets or exceeds medical security guidelines, but remains convenient for users. A major point of interest would be the use of mobile device bio-metric security to ensure the confidentiality of the app. Reach goal would be a modular health system for the device to dock to with medical equipment allowing for a routine appointment to be conducted totally remotely.
 
 ## Topic Description
 
