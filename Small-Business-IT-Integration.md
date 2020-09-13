@@ -11,4 +11,4 @@ My project concept would be to take a small business, real or simulated, and des
 
 
 # Topic Decomposition
-* [[ Covid Gym Decomposition ]]
+* [[  Decomposition ]]
