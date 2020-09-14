@@ -3,7 +3,7 @@ eHealth app to make it quick and convenient to schedule a meeting with a mental 
 
 # Overview
 
-An app allowing the client to make an appointment with their psychiatrist using the Google Calendar api.
+A progressive web app allowing the client to make an appointment with their psychiatrist using the Google Calendar api.
 
 ## Topic Description
 
