@@ -10,4 +10,4 @@ I was home schooled my entire life, and after taking a gap year for travel and t
 
 I became interested in cyber security during my junior year of high school. I was always interested in technology and hated hearing stories of people being taken advantage or having their identities stolen on the computer. After talking to a distant relative about a colleague of theirs acting on a red team pen-testing a bank, I was committed to learning more about the field. 
 
-After a few years of     
+After a few years of education, I can say I like the information assurance side of things, risk assessment, project management, system design, etc.      
