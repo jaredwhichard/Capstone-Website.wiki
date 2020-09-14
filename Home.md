@@ -1,8 +1,8 @@
 # Jared Whichard's Captone Wiki
 This is my capstones wiki page that will be evolving with my project throughout its lifespan. Follow along and get to know the thought process behind my project.
-## Jared Whichard
+> :bulb: Get to know the team a bit.
 
-> :bulb: Get to know me a bit.
+## Jared Whichard
 
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/jaredwhichard/)
