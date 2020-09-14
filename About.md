@@ -1,4 +1,5 @@
-Just a guy trying to get a degree in the apocalypse! 
+
+Just a guy trying to get a degree in the apocalypse! 22, likes long rides in an old car...
 Grew up working in the hospitality business in rural Maine and commuting "home" to New Jersey a few months a year.
 I was home schooled my entire life, and after taking a gap year for travel and to prepare for the next step of my life, came to Champlain College to study Cyber Security and Computer Network.
 
