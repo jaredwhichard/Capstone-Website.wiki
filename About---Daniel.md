@@ -1,0 +1,3 @@
+# About
+
+## I am Daniel Sourdiff I am a something year student that will be graduating this year. I have worked for the Vermont Health Network as a Risk Management Architect but due to covid I am now unemployed. I have done a lot of jobs over the years from Marine to Correctional Officer to Psychiatric Technician to running a line in GMCR production working on the robots and machines. I am very much looking forward to my real life job that should be coming soon.
