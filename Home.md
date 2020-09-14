@@ -4,7 +4,7 @@ This is our capstones wiki page that will be evolving with our project throughou
 
 ## Jared Whichard
 
-* [[About - Jared]]
+* [[About  Jared]]
 * [LinkedIn](https://www.linkedin.com/in/jaredwhichard/)
 * [E-Mail](mailto:jared.whichard@mymail.champlain.edu)
 
