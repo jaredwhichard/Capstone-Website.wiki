@@ -10,7 +10,7 @@ This is our capstones wiki page that will be evolving with our project throughou
 
 ## Daniel Sourdiff
 
-* [[About]]
+* 
 * [LinkedIn](https://www.linkedin.com/in/daniel-sourdiff/)
 * [E-Mail](mailto:daniel.sourdiff@mymail.champlain.edu)
 
