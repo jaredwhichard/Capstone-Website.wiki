@@ -22,6 +22,10 @@ This is our capstones wiki page that will be evolving with our project throughou
 * [[ Security Reports- Safe Services for the Small Business ]]
 * [[ Small Business IT Integration ]]
 
+## Design Projects
+
+* [[ Design Project 1 ]]
+* [[ References ]]
 
 # Capstone Implementation (CCC-412)
 ## Capstone Documentation Resources
