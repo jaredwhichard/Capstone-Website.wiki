@@ -17,8 +17,8 @@ This is our capstones wiki page that will be evolving with our project throughou
 # Capstone Design (CCC-410)
 
 ## [[ Capstone Topic Ideas ]]
-* [[ Counseling Service Telehealth Assistant ]]
 * [[ Telehealth in-home Health Care System “MediBuddy” ]]
+* [[ Counseling Service Telehealth Assistant ]]
 * [[ Security Reports- Safe Services for the Small Business ]]
 * [[ Small Business IT Integration ]]
 
