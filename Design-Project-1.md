@@ -9,8 +9,8 @@ During this project we have chosen to peruse the MediBuddy and an Internet of Me
 * Small Breadboard
 * Jumper Wires
 
-* Project Plan
+## Project Plan
 [Project 1 Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/1)
 
 
-* Documentation
+## Documentation
