@@ -4,10 +4,9 @@
   * [[About Dan]]
 
 ## The MediBuddy
-  * [The Idea]([Telehealth in-home Health Care System “MediBuddy”])
+## [The Idea]([Telehealth in-home Health Care System “MediBuddy”])
   * [[Design Project 1]]
-
-References
+  * [[References]]
 ## [Conceptual Topics]([[Capstone-Topic-Ideas]])
   * [[Telehealth in-home Health Care System “MediBuddy”]]
   * [[Counseling Service Telehealth Assistant]]
