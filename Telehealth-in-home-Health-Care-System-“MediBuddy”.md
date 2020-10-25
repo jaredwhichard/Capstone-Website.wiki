@@ -11,7 +11,7 @@ To put this into a more feasible scope, my project would be to research and deve
 
 Another avenue allowing my project to remain "close to home" would be to provide a teleheath platform for the Champlain College counseling service. A quick and convenient way for people to get in touch with those that are there for them can make all the difference. The primary function of this app would be to connect to trained professionals in case of an emergency, manage and schedule appointments, check in and and journal. 
 
-## [[ Concerns & Implications ]]
+## [[ Concerns and Implications ]]
 
 ## Open Source eHealth Platforms
 * [MySignals](http://www.my-signals.com/) warning, this site is all in http, the product that they offer and the documentation seem to be very promising for an Arduino eHealth monitor.
