@@ -12,5 +12,5 @@ During this project we have chosen to peruse the MediBuddy and an Internet of Me
 
 
 ## Project Plan
-### Now that we have tested with project 1 we know we need to have better hardware then our first try so this time we will work on prototyping a item that accurately gives you pulse and O2 stats. We will work together as before on most of it, because as a team troubleshooting seems to get done quicker.
+Now that we have tested with project 1 we know we need to have better hardware then our first try so this time we will work on prototyping a item that accurately gives you pulse and O2 stats. We will work together as before on most of it, because as a team troubleshooting seems to get done quicker.
 
