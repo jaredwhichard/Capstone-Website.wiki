@@ -25,6 +25,7 @@ This is our capstones wiki page that will be evolving with our project throughou
 ## Design Projects
 
 * [[ Design Project 1 ]]
+* [[ Design Project 2 ]]
 * [[ References ]]
 
 # Capstone Implementation (CCC-412)
