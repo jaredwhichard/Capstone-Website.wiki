@@ -10,3 +10,9 @@
 | | Annotation  |
 | [4](references#4) | Citation Details
 | | Annotation  |
+
+### To be properly sited:
+https://www.dicardiology.com/product/pulse-oximeter-extends-telehealth-platform
+http://www.shl-telemedicine.com/portfolio/telepox/
+https://how2electronics.com/interfacing-max30100-pulse-oximeter-sensor-arduino/#Bill_of_Materials
+https://www.cebm.net/covid-19/question-should-smartphone-apps-be-used-as-oximeters-answer-no/
