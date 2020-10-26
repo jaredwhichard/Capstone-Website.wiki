@@ -5,7 +5,7 @@
 * This is overlapping with Ethical in our case because we wouldn't want to be responsible for anything to harm someone as our MediBuddy is  to help people.
 * This must be more accurate then a phone application for it to be a viable solution.
 
-## Liability
+## Mitigation
 * To produce this as a real product we would need to have it clinically tested and approved for it to be an acceptable solution for Telemed.
 
 
