@@ -6,8 +6,8 @@ To manage this concern we reiterate the fact that this project is purely meant f
 
 ## Legal
 
-Open-source software and licenses
+Through out design and implementation we will be making use open-source software and others code. We need to be mindful of the licenses that these programs are protected by and ensure that we are not infringing on any of them. We can foresee using software that allows for research use but not in a for profit device. While we do not intend to turn this in to a business venture it would be helpful to create a record to the programs we use and the licenses protecting them.
 
 ## Data Security
 
-Medical record privacy
+Medical record privacy is extremely important and any breaches of the data the MediBuddy is designed to ingest could be very bad. There is also the risk with a continuation of sensors that biometrics used for security could be ingested which may provide future vulnerabilities for users.
