@@ -16,3 +16,15 @@ Now that we have tested with project 1 we know we need to have better hardware t
 
 
 ![image](https://user-images.githubusercontent.com/60436798/98155468-48d01b80-1ea4-11eb-8f84-3f3e7df994c5.png)
+
+
+## Reflection 11/4/2020
+* As awesome as this project is there are somethings that make it really frustrating.
+* Arduino is one.
+* To expand on that learning the basics of Arduino is harder then learning a new OS. It is not intuitive and it seems like any "Walk throughs" seem to forget the rest of what was done before.
+* Now that we have set up the beginnings of a prototype there is light at the end of the tunnel.
+* One thing to always check if not getting power anymore is if your partner may have switch the cables around.
+* A couple tutorials we have tried are:
+1. https://create.arduino.cc/projecthub/SurtrTech/measure-heart-rate-and-spo2-with-max30102-c2b4d8
+2. https://makersportal.com/blog/2019/6/24/arduino-heart-rate-monitor-using-max30102-and-pulse-oximetry#max_library
+* We have started with the second one because it seems like it doesnt jump to display information before you get information. (Trying not to count our chickens before they hatch.)
