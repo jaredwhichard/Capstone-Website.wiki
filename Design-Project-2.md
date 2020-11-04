@@ -27,4 +27,4 @@ Now that we have tested with project 1 we know we need to have better hardware t
 * A couple tutorials we have tried are:
 1. https://create.arduino.cc/projecthub/SurtrTech/measure-heart-rate-and-spo2-with-max30102-c2b4d8
 2. https://makersportal.com/blog/2019/6/24/arduino-heart-rate-monitor-using-max30102-and-pulse-oximetry#max_library
-* We have started with the second one because it seems like it doesnt jump to display information before you get information. (Trying not to count our chickens before they hatch.)
+* We have started with the second one because it seems like it doesn't jump to display information before you get information. (Trying not to count our chickens before they hatch.)
