@@ -9,5 +9,5 @@ Healthcare can be difficult to access a variety of reasons, and with the dangers
 ## Purpose
 The purpose of our project is to create a device that improves upon the capabilities of telehealth and in doing so, make healthcare more accessible.
 
-References
+### References
 Czeisler, Mark É., et al. “Delay or Avoidance of Medical Care Because of COVID-19–Related Concerns — United States, June 2020.” MMWR. Morbidity and Mortality Weekly Report, vol. 69, 2020. www.cdc.gov, doi:10.15585/mmwr.mm6936a4.
