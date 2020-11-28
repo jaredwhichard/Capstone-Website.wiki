@@ -1,7 +1,7 @@
 # Arduino Heart Rate Monitor
 
-During our project 2 we had some lag time on our new monitor and decided to revisit our first heart rate monitor.
-Our sensor is an inexpensive version of a popular pulse sensor and we had issues with it not being able to read a pulse with any reliability from our Raspberry Pi. The sensor was designed for use with an Arduino so we used started using that and pairing it with our building skills programing on the Arduino.
+During our Project 2 we had some lag time on our new monitors arriving and decided to revisit our first heart rate monitor.
+Our sensor is an inexpensive version of a popular pulse sensor and we had issues with it not being able to read a pulse with any reliability from our Raspberry Pi. The sensor was designed for use with an Arduino so to test our building skills programing on the Arduino we based this sensor on the Arduino.
 
 ## The Hardware
 * Arduino R3
@@ -9,7 +9,7 @@ Our sensor is an inexpensive version of a popular pulse sensor and we had issues
 * Simple LED
 
 ## Physical Set-up
-Since we had reliability issues with the last iteration, we decided to work without a breadboard to eliminate points of failure. The pulse sensor has three connections: Data (S), Positive (+), and Ground (-). Labeling on the sensors vary by manufacture but this is how our came. The Positive will be connected to the 5v Power supply, the Ground will be connected to an available GND and the data wire will connect to the analog 0 (A0) port.
+Since we had reliability issues with the last iteration, we decided to work without a breadboard to eliminate points of failure. The pulse sensor has three connections: Data (S), Positive (+), and Ground (-). Labeling on the sensors vary by manufacture but this is how ours came. The Positive will be connected to the 5v Power supply, the Ground will be connected to an available GND and the data wire will connect to the analog 0 (A0) port.
 The LED connects very simply to the Digital 13 port and Ground port.
 ![image](https://user-images.githubusercontent.com/47866693/100525358-258c4980-318e-11eb-8166-724a298f56ec.png)
 ## Programming
