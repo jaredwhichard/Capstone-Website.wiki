@@ -24,7 +24,9 @@
 | | Annotation  |
 | [11](references#11) | Wolf, J. “Wearable Wireless Wonder. Remote Monitoring Transmits Data for Patient Assessment in the Field.” Health Management Technology, vol. 21, no. 12, Nelson Publishing Inc, Dec. 2000, pp. 30–31. 11141992.
 | | Annotation  |
-| [12](references#12) | 
+| [12](references#12) | Cacovean, Dan, et al. “IoT System in Diagnosis of Covid-19 Patients.” Informatica Economica; Bucharest, vol. 24, no. 2, INFOREC Association, July 2020, pp. 75–89. ProQuest, doi:http://dx.doi.org.cobalt.champlain.edu/10.24818/issn14531305/24.2.2020.07.
+| | Annotation  |
+| [13](references#13) | 
 | | Annotation  |
 
 ### To be properly sited:
