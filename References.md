@@ -26,9 +26,10 @@
 | | Annotation  |
 | [12](references#12) | Cacovean, Dan, et al. “IoT System in Diagnosis of Covid-19 Patients.” Informatica Economica; Bucharest, vol. 24, no. 2, INFOREC Association, July 2020, pp. 75–89. ProQuest, doi:http://dx.doi.org.cobalt.champlain.edu/10.24818/issn14531305/24.2.2020.07.
 | | Annotation  |
-| [13](references#13) | 
+| [13](references#13) | Fenske, Sean. “Design Innovation vs. The ‘What If?’” Medical Design Technology, vol. 18, no. 6, Advantage Business Media, Aug. 2014, pp. 6–6. 
 | | Annotation  |
-
+| [14](references#14) | 
+| | Annotation  |
 ### To be properly sited:
 https://www.dicardiology.com/product/pulse-oximeter-extends-telehealth-platform
 http://www.shl-telemedicine.com/portfolio/telepox/
