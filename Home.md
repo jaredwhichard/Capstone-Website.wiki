@@ -26,6 +26,7 @@ This is our capstones wiki page that will be evolving with our project throughou
 
 * [[ Design Project 1 ]]
 * [[ Design Project 2 ]]
+* [[ Capstone Topic ]]
 * [[ Arduino-Heart-Rate-Monitor ]]
 * [[ References ]]
 
