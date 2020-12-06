@@ -30,7 +30,7 @@ This is our capstones wiki page that will be evolving with our project throughou
 * [[ Arduino-Heart-Rate-Monitor ]]
 
 
-# Capstone Implementation (CCC-412)
+# [[ Capstone Implementation ]] (CCC-412)
 * [[ Capstone Topic ]]
 
 ## Capstone Documentation & Resources
