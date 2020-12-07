@@ -6,7 +6,7 @@ We will base our device around the MAX30102 Pulse Oximeter and Heart-Rate Sensor
 
 
 ***
-* [[ Milestones and Issues ]]
+* [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/3)
   * [[ Sprint X ]]
 * Documentation
   * [[ To Be Identified Upon Creation ]]
