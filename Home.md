@@ -32,25 +32,25 @@ This is our capstones wiki page that will be evolving with our project throughou
 
 # [Capstone Implementation](https://github.com/jaredwhichard/Capstone-Website/projects/1) (CCC-412)
 ### Dates are subject to change
-## [[ Sprint #1 ]] (Title)
+## [[ 1st Sprint ]] (Title)
 Timeframe: January 25th- February 7th   
 
 > Sprint Description
 (Demonstration Video)
   
-## [[ Sprint #2 ]] (Title)
+## [[ 2nd Sprint ]] (Title)
 Timeframe: February 8th - February 21st  
 
 > Sprint Description
 (Demonstration Video)
   
-## [[ Sprint #3 ]] (Title)
+## [[ 3rd Sprint ]] (Title)
 Timeframe: February 22nd - March 7th  
 
 > Sprint Description
 (Demonstration Video)
   
-## [[ Sprint #4 ]] (Title)
+## [[ 4th Sprint ]] (Title)
 Timeframe: March 8th- March 21st
 <br\>
 > Sprint Description
