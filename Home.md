@@ -30,7 +30,7 @@ This is our capstones wiki page that will be evolving with our project throughou
 * [[ Arduino-Heart-Rate-Monitor ]]
 
 
-# Capstone Implementation (CCC-412)
+# [Capstone Implementation](https://github.com/jaredwhichard/Capstone-Website/projects/1) (CCC-412)
 ### Dates are subject to change
 ## [[ Sprint #1 ]] (Title)
 Timeframe: January 25th- February 7th   
