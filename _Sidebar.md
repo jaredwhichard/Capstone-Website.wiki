@@ -17,7 +17,7 @@
   * [[Security Reports- Safe Services for the Small Business]]
   * [[Small Business IT Integration]]
 # Capstone Implementation (CCC-412)
-  * [[ Sprint #1 ]]
-  * [[ Sprint #2 ]]
-  * [[ Sprint #3 ]]
-  * [[ Sprint #4 ]]
+  * [[ 1st Sprint ]]
+  * [[ 2nd Sprint ]]
+  * [[ 3rd Sprint ]]
+  * [[ 4th Sprint ]]
