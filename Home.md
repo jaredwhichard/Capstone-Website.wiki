@@ -59,6 +59,7 @@ Timeframe: March 8th- March 21st
 
 ***
 
-# Capstone Documentation & Resources
+# Capstone Resources
 ## [[ References ]]
+## [[ Dependencies ]]
 
