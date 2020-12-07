@@ -30,9 +30,26 @@ This is our capstones wiki page that will be evolving with our project throughou
 * [[ Arduino-Heart-Rate-Monitor ]]
 
 
-# [[ Capstone Implementation ]] (CCC-412)
-* [[ Capstone Topic ]]
+# Capstone Implementation (CCC-412)
+### Dates are subject to change
+## [[ Sprint #1 ]] (Title)
+Timeframe: January 25th- February 7th
+> Sprint Description
+(Demonstration Video)  
+## [[ Sprint #2 ]] (Title)
+Timeframe: February 8th - February 21st
+> Sprint Description
+(Demonstration Video)  
+## [[ Sprint #3 ]] (Title)
+Timeframe: February 22nd - March 7th
+> Sprint Description
+(Demonstration Video)  
+## [[ Sprint #4 ]] (Title)
+Timeframe: March 8th- March 21st
+> Sprint Description
+(Demonstration Video)  
+
 
 ## Capstone Documentation & Resources
-* [[ References ]]
+## [[ References ]]
 
