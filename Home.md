@@ -57,6 +57,8 @@ Timeframe: March 8th- March 21st
 (Demonstration Video)  
 
 
-### Capstone Documentation & Resources
+***
+
+# Capstone Documentation & Resources
 ## [[ References ]]
 
