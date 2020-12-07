@@ -6,7 +6,7 @@ We will base our device around the MAX30102 Pulse Oximeter and Heart-Rate Sensor
 
 
 ***
-* [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/3)
+* [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/3) Tasks in planed order of completion
   * [ Assemble Hardware ]( https://github.com/jaredwhichard/Capstone-Website/issues/43 )
   * [ Create Arduino Program Base ]( https://github.com/jaredwhichard/Capstone-Website/issues/44 )
   * [ Add Pulse Program ]( https://github.com/jaredwhichard/Capstone-Website/issues/45 )
