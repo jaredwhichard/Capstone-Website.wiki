@@ -7,12 +7,12 @@ We will base our device around the MAX30102 Pulse Oximeter and Heart-Rate Sensor
 
 ***
 * [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/3)
-  * [[  ]]
-  * [[  ]]
-  * [[  ]]
-  * [[  ]]
-  * [[ Create Program ]]  
-  * [[ 3D Print Container ]]
+  * [ Assemble Hardware ]( https://github.com/jaredwhichard/Capstone-Website/issues/43 )
+  * [ Create Arduino Program Base ]( https://github.com/jaredwhichard/Capstone-Website/issues/44 )
+  * [ Add Pulse Program ]( https://github.com/jaredwhichard/Capstone-Website/issues/45 )
+  * [ Add SP02 Program ]( https://github.com/jaredwhichard/Capstone-Website/issues/46 )
+  * [ Test Built-in Readout & Control ]( https://github.com/jaredwhichard/Capstone-Website/issues/47 )
+  * [ 3D Print Container ]( https://github.com/jaredwhichard/Capstone-Website/issues/48 )
 * Documentation
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
