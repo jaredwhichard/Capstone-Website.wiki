@@ -12,5 +12,5 @@ We will base our device around the MAX30102 Pulse Oximeter and Heart-Rate Sensor
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
-  * [[ Sprint Reflection and Chronological Journal- MediBuddy Sprint 1 ]]
+  * [[ 1st Sprint Reflection and Chronological Journal MediBuddy  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
