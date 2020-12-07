@@ -16,6 +16,9 @@
   * [[Counseling Service Telehealth Assistant]]
   * [[Security Reports- Safe Services for the Small Business]]
   * [[Small Business IT Integration]]
+
+***
+
 # Capstone Implementation (CCC-412)
   * [[ 1st Sprint ]]
   * [[ 2nd Sprint ]]
