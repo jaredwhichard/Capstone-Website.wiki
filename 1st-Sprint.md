@@ -1,4 +1,4 @@
-💡 This is our first sprint of the projects implementation. Over the course of the Spring semester, we will have 4 iterative sprints that will help us meet our projects goals of creating a prototype medical device that can ingest vitals, store them, and securely transmit them.
+💡 This is our first sprint of the projects implementation. Over the course of the Spring semester, we will have 4 iterative sprints that will help us meet our projects goals of creating a prototype medical device that can **ingest vitals**, store them, and securely transmit them.
 
 # 1st Sprint Description
 During this sprint we will be focusing on establishing the physical prototype and associated code, that we can use for testing in the following sprints.
