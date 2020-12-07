@@ -11,4 +11,5 @@ During this sprint we will begin working on the storage of the data we ingest fr
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
+  * [[ 2nd Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
