@@ -52,7 +52,7 @@ Timeframe: February 22nd - March 7th
   
 ## [[ 4th Sprint ]] Reiterative Trouble Shooting & Testing
 Timeframe: March 8th- March 21st
-<br\>
+
 > Fix outstanding issues, test functionality, and improve.
 (Demonstration Video)  
 
