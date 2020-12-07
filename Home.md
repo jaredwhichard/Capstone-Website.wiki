@@ -35,25 +35,25 @@ This is our capstones wiki page that will be evolving with our project throughou
 ## [[ 1st Sprint ]] Testing Device Preparation
 Timeframe: January 25th- February 7th   
 
-> Sprint Description
+> Establish the physical prototype and associated code. Collect 2 forms of physiological vitals using our own code.
 (Demonstration Video)
   
 ## [[ 2nd Sprint ]] Secure Data Storage
 Timeframe: February 8th - February 21st  
 
-> Sprint Description
+> Develop a method of data storage and prepare for transmission.
 (Demonstration Video)
   
 ## [[ 3rd Sprint ]] Secure Data Transmission
 Timeframe: February 22nd - March 7th  
 
-> Sprint Description
+> Develop a method of secure and efficient transmission and integrate with collection.
 (Demonstration Video)
   
 ## [[ 4th Sprint ]] Reiterative Trouble Shooting & Testing
 Timeframe: March 8th- March 21st
 <br\>
-> Sprint Description
+> Fix outstanding issues, test functionality, and improve.
 (Demonstration Video)  
 
 
