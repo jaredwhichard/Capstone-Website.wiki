@@ -10,5 +10,5 @@ During this sprint, we will be looking back at the process at the issues that ha
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
-  * [[ 4th Sprint Reflection and Chronological Journal  ]]
+  * [[ Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
