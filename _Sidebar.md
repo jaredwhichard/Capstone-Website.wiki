@@ -4,7 +4,7 @@
   * [About Dan]([[About--Dan]])
 
 # Capstone Design (CCC-410)
-## The MediBuddy
+
   * [The Idea]([[Telehealth-in-home-Health-Care-System-“MediBuddy”]])
   * [[Design Project 1]]
   * [[Design Project 2]]
@@ -18,7 +18,7 @@
   * [[Small Business IT Integration]]
 
 ***
-
+## [[ Capstone Topic ]]
 # Capstone Implementation (CCC-412)
   * [[ 1st Sprint ]]
   * [[ 2nd Sprint ]]
