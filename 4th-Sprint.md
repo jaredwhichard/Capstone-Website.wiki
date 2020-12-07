@@ -4,8 +4,13 @@
 During this sprint, we will be looking back at the process at the issues that have arisen and the improvements that can be made. If all goes according to plan, we should have a device that can ingest vitals, store them, and securely transmit them. We want to review that process and improve the process. We will testing functionality, and smoothing and cracks.
 
 ***
-* [[ Milestones and Issues ]]
-  * [[ Sprint X ]]
+* [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/6) 
+  * [[  ]]
+  * [[  ]]
+  * [[  ]]
+  * [[  ]]
+  * [[  ]] 
+  * [[  ]]
 * Documentation
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
