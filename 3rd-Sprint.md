@@ -5,8 +5,13 @@ During this sprint, we will be developing a method to securely transmit our data
 
 
 ***
-* [[ Milestones and Issues ]]
-  * [[ Sprint X ]]
+* [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/4) 
+  * [[  ]]
+  * [[  ]]
+  * [[  ]]
+  * [[  ]]
+  * [[  ]] 
+  * [[  ]]
 * Documentation
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
