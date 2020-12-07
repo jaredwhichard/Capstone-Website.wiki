@@ -11,5 +11,5 @@ During this sprint, we will be developing a method to securely transmit our data
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
-  * [[ 3rd Sprint Reflection and Chronological Journal  ]]
+  * [[ Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
