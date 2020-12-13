@@ -1,7 +1,7 @@
 # [[Home]]
 ## About Us
   * [[About Jared]]
-  * [[About Dan]]
+  * [[About Daniel]]
 
 # Capstone Design (CCC-410)
 
