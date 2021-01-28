@@ -50,7 +50,7 @@ Timeframe: February 22nd - March 7th
 > Develop a method of secure and efficient transmission and integrate with collection.
 (Demonstration Video)
   
-## [[ 4th Sprint ]] Reiterative Trouble Shooting & Testing
+## [[ 4th Sprint ]] Reiterative TroubleShooting & Testing
 Timeframe: March 8th- March 21st
 
 > Fix outstanding issues, test functionality, and improve.
