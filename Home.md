@@ -14,6 +14,9 @@ This is our capstones wiki page that will be evolving with our project throughou
 * [LinkedIn](https://www.linkedin.com/in/daniel-sourdiff/)
 * [E-Mail](mailto:daniel.sourdiff@mymail.champlain.edu)
 
+# [[ Capstone Topic ]]
+**Telehealth in-home Health Care System “MediBuddy”**
+
 # Capstone Design (CCC-410)
 
 ## [[ Capstone Topic Ideas ]]
