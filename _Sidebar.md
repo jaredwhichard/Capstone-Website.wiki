@@ -3,6 +3,9 @@
   * [[About Jared]]
   * [[About Daniel]]
 
+# [[ Capstone Topic ]]
+**Telehealth in-home Health Care System “MediBuddy”**
+
 # Capstone Design (CCC-410)
 
   * [The Idea]([[Telehealth-in-home-Health-Care-System-“MediBuddy”]])
@@ -11,14 +14,14 @@
   * [[References]]
   * [[Abstract, Problem, and Purpose]]
 
-## [Conceptual Topics]([[Capstone-Topic-Ideas]])
+### [Conceptual Topics]([[Capstone-Topic-Ideas]])
   * [[Telehealth in-home Health Care System “MediBuddy”]]
   * [[Counseling Service Telehealth Assistant]]
   * [[Security Reports- Safe Services for the Small Business]]
   * [[Small Business IT Integration]]
 
 ***
-## [[ Capstone Topic ]]
+
 # Capstone Implementation (CCC-412)
   * [[ 1st Sprint ]]
   * [[ 2nd Sprint ]]
