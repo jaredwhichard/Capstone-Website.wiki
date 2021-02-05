@@ -6,9 +6,9 @@ For our testing we used a Raspberry Pi 4, but theoretically, the process should 
 * Raspberry Pi 4
 * MAX30102 Breakout board
 
-|      Table of Contents      |                                                                                                 |
-| --------------------------- | ----------------------------------------------------------------------------------------------- |
-| [Raspberry Pi Setup](#raspberry-pi-setup) |                                                                                   |
+|      Table of Contents      | 
+| --------------------------- |
+| [Raspberry Pi Setup](#raspberry-pi-setup) |                                                                                   
 |  |  |
 
 ## Raspberry Pi Setup 
