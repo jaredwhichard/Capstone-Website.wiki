@@ -40,7 +40,7 @@ Timeframe: January 25th- February 7th
 
 > Establish the physical prototype and associated code. Collect 2 forms of physiological vitals using our own code.
 (Demonstration Video)
-  
+* [[ MAX30102 on Raspberry Pi Setup ]]  
 ## [[ 2nd Sprint ]] Secure Data Storage
 Timeframe: February 8th - February 21st  
 
