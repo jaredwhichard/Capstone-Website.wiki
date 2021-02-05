@@ -14,7 +14,7 @@ We will base our device around the MAX30102 Pulse Oximeter and Heart-Rate Sensor
   * [ Test Built-in Readout & Control ]( https://github.com/jaredwhichard/Capstone-Website/issues/47 )
   * [ 3D Print Container ]( https://github.com/jaredwhichard/Capstone-Website/issues/48 )
 * Documentation
-  * [[ To Be Identified Upon Creation ]]
+  * [[ MAX30102-on-Raspberry-Pi-Setup ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ Sprint Reflection and Chronological Journal  ]]
