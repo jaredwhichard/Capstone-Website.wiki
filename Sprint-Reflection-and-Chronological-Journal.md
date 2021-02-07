@@ -42,11 +42,8 @@
 👍  
 Jared Week 1- We didn't create a lot this week but came up with some really good ideas for future work. Two main ideas that came out of this week were developing our Arduino code (yet to be created) into a publishable library for the Arduino IDE. We also discussed the use of the Azure IoT Connector for FHIR as a possible secure cloud platform.
 
-Daniel Week 1- We were able to meet virtually and talked about some really good ideas around the code which Jared is going to work with me more on once we can meet in person. I was looking into some sort 3D- containment to clean it up a bit. 
-
 Jared Week 2- Pleased with the programming progress made although anticipating the need to reconsider and condensing scope. Raspberry Pi has seemed like the more capable overall platform, although there is more existing explanation on the interaction between the Arduino and MAX30102 breakout board. I've decided to try to overcome the connection issues we experienced during the planning stage with the Pi. I'm really looking forward to creating a basic guide to publish because there seems to be a descent amount of interest.      
 
-Daniel Week 2- We have been in contact this week about platforms and different ideas around maybe using logging to store and transport the information we get from the sensor. As a logfile might be a good way to do that. We will see as we look more into it. I have also been looking at fit and finish but did just break the 3D printer but will be fixing it soon.
 ***
 
 ## 2nd Sprint Overview
