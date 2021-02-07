@@ -35,7 +35,7 @@
 > **Task Debrief:** (link to any completed documentation, acknowledge short comings or achievements, mention problems and revisions if necessary)
 
 ### Task Completion & Accompanying Documentation
-* 
+* [[ MAX30102-on-Raspberry-Pi-Setup ]]
 ### Difficulties Encountered
 💢 
 ### Reflection
