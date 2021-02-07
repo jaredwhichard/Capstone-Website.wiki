@@ -1,0 +1,3 @@
+Daniel Week 1- We were able to meet virtually and talked about some really good ideas around the code which Jared is going to work with me more on once we can meet in person. I was looking into some sort 3D- containment to clean it up a bit.
+
+Daniel Week 2- We have been in contact this week about platforms and different ideas around maybe using logging to store and transport the information we get from the sensor. As a logfile might be a good way to do that. We will see as we look more into it. I have also been looking at fit and finish but did just break the 3D printer but will be fixing it soon.
