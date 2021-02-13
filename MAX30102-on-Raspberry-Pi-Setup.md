@@ -9,9 +9,13 @@ For our testing we used a Raspberry Pi 4, but theoretically, the process should 
 |      Table of Contents      | 
 | --------------------------- |
 | [Raspberry Pi Setup](#raspberry-pi-setup) |                                                                                   
-|  |  |
+| [Physical Connection](#physical-connection) |  
+| [The Code](the-code) |
 
-## Raspberry Pi Setup 
+
+***
+
+# Raspberry Pi Setup 
 **1. Boot the device with the Raspberry Pi OS (former Raspbian).**
 
 **2. Once running, open a terminal and update the device.**
@@ -32,6 +36,28 @@ I2C is a protocol that will allow the Pi to be connected to peripherals through 
 
 The Raspberry Pi should now be prepared to communicate with the MAX30102, the next step is establishing a physical connection.
 
-## Physical Connection
-Now that the Raspberry Pi is ready to communicate with the MAX30102 breakout board using I2C as a communication protocol, we need to connect the board and the Pi. 
+***
+
+# Physical Connection
+Now that the Raspberry Pi is ready to communicate with the MAX30102 breakout board using I2C as a communication protocol, we need to connect the board and the Pi.   
+The following connections are used for the first code we will utilize.
+Our MAX30102 sensor has a slightly different layout then the one in the diagram below, however the connections will be the same.   
+
+<a href="url"><img src="https://user-images.githubusercontent.com/47866693/107854529-6b9a9600-6dea-11eb-8adb-e6402c7b911d.png" align="left" height="428" width="428" ></a>
+
+* On the Raspberry Pi, you can run a command in the terminal to print the GPIO pin usage on the Pi: ` pinout ` 
+
+| Raspberry Pi | MAX30102 |
+| - | - |
+| 3.3V (pin1) | VIN |
+| I2C_SDA1 (pin3; GPIO 2) | SDA |
+| I2C_SCL1 (pin5; GPIO 3) | SCL |
+| GND (pin9) | GND |
+  
+
+
+***
+
+# The Code
+During this sprint we want to get the sensor operational with the Raspberry Pi, for the code we are utilize some of the great open source community work with the MAX30102, in particular, that of [Doug Burrell](https://github.com/doug-burrell).
 
