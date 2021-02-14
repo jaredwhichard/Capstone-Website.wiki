@@ -61,5 +61,12 @@ Our MAX30102 sensor has a slightly different layout then the one in the diagram 
 # The Code
 During this sprint we want to get the sensor operational with the Raspberry Pi, for the code we are utilize some of the great open source community work with the MAX30102, in particular, that of [Doug Burrell](https://github.com/doug-burrell).
 
-* For the program to work we will need to download the numpy library for python: ` sudo apt install python-numpy `
-* I also installed another library that is used for better gpio interfacing, although I'm not positive that was required:
+* For the program to work we will need to download the numpy library for python: ` sudo apt-get install build-essential python-dev python-pip python-smbus python-numpy git `
+* I also installed another library that is used for better gpio interfacing, although I'm not positive that was required: ` sudo pip install RPi.GPIO `
+* Then we will use the repository from Doug Burrell: ` sudo git clone https://github.com/doug-burrell/max30102 `
+* Now navigate to the new repository ` cd /max30102/ `
+* Check the contents of the directory, there should be multiple files but main.py with operate the sensor: ` ls `  
+* And run the main.py file with python: ` python main.py` 
+
+![image](https://user-images.githubusercontent.com/47866693/107891256-62452280-6eeb-11eb-9ed7-1ac3b40cf6dc.png)
+Above is an example of the code running with the sensor. We can note a number of unusual results that ultimately make the data unreliable. However it provides us with good insights when moving forward. There are a number of issues that could be causing the sparatic results, one being sensor pressure and light interference. With a finger clip to attach the MAX30102 sensor to a finger securely we can keep solid pressure and block light from impacting the inferred sensor. We can also see how the current readout will not be suitable for our end product, but it will provide functions that will help us continue. 
