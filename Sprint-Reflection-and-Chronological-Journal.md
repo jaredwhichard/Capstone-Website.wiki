@@ -43,7 +43,9 @@
 Jared Week 1- We didn't create a lot this week but came up with some really good ideas for future work. Two main ideas that came out of this week were developing our Arduino code (yet to be created) into a publishable library for the Arduino IDE. We also discussed the use of the Azure IoT Connector for FHIR as a possible secure cloud platform.
 
 Jared Week 2- Pleased with the programming progress made although anticipating the need to reconsider and condensing scope. Raspberry Pi has seemed like the more capable overall platform, although there is more existing explanation on the interaction between the Arduino and MAX30102 breakout board. I've decided to try to overcome the connection issues we experienced during the planning stage with the Pi. I'm really looking forward to creating a basic guide to publish because there seems to be a descent amount of interest.      
-
+  
+Jared Week 3- At the beginning of this week I was struggling to get readouts from the MAX30102 on the Raspberry Pi. My task for the week was to get readouts working and finding usable code. I started out utilizing a repository from [vrano714](https://github.com/vrano714/max30102-tutorial-raspberrypi) on GitHub but was failing to get readouts. I found another repository that built off vrano714's work but also uses less physical connections. The repository by [Doug Burrell](https://github.com/doug-burrell/max30102) proved to work after some further troubleshooting. One of the main takeaways from this week was that I need to double check which libraries the code needs to run properly and open-source authors don't always make it easy to determine the needed libraries. For the future I'm looking into the MLX90614ESF for temperature sensing.
+ 
 ***
 
 ## 2nd Sprint Overview
