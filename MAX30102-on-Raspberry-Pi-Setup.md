@@ -61,3 +61,5 @@ Our MAX30102 sensor has a slightly different layout then the one in the diagram 
 # The Code
 During this sprint we want to get the sensor operational with the Raspberry Pi, for the code we are utilize some of the great open source community work with the MAX30102, in particular, that of [Doug Burrell](https://github.com/doug-burrell).
 
+* For the program to work we will need to download the numpy library for python: ` sudo apt install python-numpy `
+* I also installed another library that is used for better gpio interfacing, although I'm not positive that was required:
