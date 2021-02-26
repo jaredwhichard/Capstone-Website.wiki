@@ -15,7 +15,7 @@ We will base our device around the MAX30102 Pulse Oximeter and Heart-Rate Sensor
   * [ 3D Print Container ]( https://github.com/jaredwhichard/Capstone-Website/issues/48 )
 * Documentation
   * [[ MAX30102-on-Raspberry-Pi-Setup ]]
-  * [[ To Be Identified Upon Creation ]]
+  * [[ Infrared Temperature Sensor Configuration ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
