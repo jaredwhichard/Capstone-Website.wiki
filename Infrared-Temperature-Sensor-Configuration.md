@@ -12,4 +12,5 @@ To further increase the function of the MediBuddy we determined that temperature
 ## Raspberry Pi Setup
 
 ## Physical Connections
-![image](https://user-images.githubusercontent.com/47866693/109352022-30678080-7848-11eb-9662-ddfe217fd81b.png)
+
+<a href="url"><img src="https://user-images.githubusercontent.com/47866693/109352022-30678080-7848-11eb-9662-ddfe217fd81b.png" align="left" height="528" width="328" ></a>
