@@ -60,7 +60,7 @@ Jared Week 5- We were able to make a demonstration of our sprint to date this we
 💢 
 ### Reflection
 👍
-
+Jared Week 6-This week we were able to begin addressing one of our greatest hurdles for this project, programing and app development. Both Dan and I had identified this as a weak point from the beginning of the project. We have some experience programming, but creating an interactive user application has been beyond our skill set. We started off this week by sitting down with a professional programmer to discuss our plan and go over the code that interacts with our sensors. From our consultation we had a lot to think about regarding Sprint 2 especially. We are now planning on running each sensor program as individual services that are interacted with through a primary application. This might seem like a big shift in our plan but I feel like through our consultation we are further defining this sprint. Huge props to Dan for getting us in contact with our consultant and thanks to them for volunteering their time.
 ***
 
 ## 3rd Sprint Overview
