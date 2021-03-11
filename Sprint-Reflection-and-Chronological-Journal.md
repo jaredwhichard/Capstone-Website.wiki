@@ -3,7 +3,8 @@
 |          Table of Contents          |                                    Documentation                                                |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------- |
 | [1st Sprint](##1st-Sprint-Overview) |                                                                                                 |
-|                                     |                                                                                                 |
+|                                     | [[ MAX30102 on Raspberry Pi Setup ]]                                                            |
+|                                     | [[ Infrared Temperature Sensor Configuration ]]                                                 |
 | [2nd Sprint](##2nd-Sprint-Overview) |                                                                                                 |
 |                                     |                                                                                                 |
 | [3rd Sprint](##3rd-Sprint-Overview) |                                                                                                 |
