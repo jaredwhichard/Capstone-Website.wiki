@@ -51,6 +51,8 @@ Jared Week 4- This week was great for collaboration and sharing ideas. We were l
  I also received the MLX90614ESF infrared temperature sensor and began working with that. As we've previously noted, there are many more public guides for the Arduino and these sensors, but I was able to find a python library that interacts with the Pi. I was able to detect temperature with a prebuilt Arduino example, and write a basic python code to interact with the Pi library. I plan to create documentation on this process next week and see a clear path for a program to interact with both sensors.
 
 Jared Week 5- We were able to make a demonstration of our sprint to date this week that I believe went fairly well. I provided more information on the thermometer documentation including an improved wiring diagram that I haven't been able to find elsewhere. While we had a chance to work together we created a test that confirmed the both sensors will be able to function without interfering with eachother.
+
+
 ***
 
 ## 2nd Sprint Overview
@@ -62,6 +64,8 @@ Jared Week 5- We were able to make a demonstration of our sprint to date this we
 ### Reflection
 👍
 Jared Week 6-This week we were able to begin addressing one of our greatest hurdles for this project, programing and app development. Both Dan and I had identified this as a weak point from the beginning of the project. We have some experience programming, but creating an interactive user application has been beyond our skill set. We started off this week by sitting down with a professional programmer to discuss our plan and go over the code that interacts with our sensors. From our consultation we had a lot to think about regarding Sprint 2 especially. We are now planning on running each sensor program as individual services that are interacted with through a primary application. This might seem like a big shift in our plan but I feel like through our consultation we are further defining this sprint. Huge props to Dan for getting us in contact with our consultant and thanks to them for volunteering their time.
+
+Jared Week 7- This week I mostly worked on updating the project via GitHub. I updated the sprint after meeting with Dan to reflect that we are beginning this sprint with the primary goal of creating a application to operate the MediBuddy from. I would have like to dedicate more time to technical implementation this week and plan to do more next week. It will be time to start writing and debugging python soon which I am still apprehensive about.
 ***
 
 ## 3rd Sprint Overview
