@@ -41,10 +41,11 @@ Timeframe: January 25th- February 7th
 > Establish the physical prototype and associated code. Collect 2 forms of physiological vitals using our own code.
 (Demonstration Video)
 * [[ MAX30102 on Raspberry Pi Setup ]]  
-## [[ 2nd Sprint ]] Secure Data Storage
+
+## [[ 2nd Sprint ]] App Development
 Timeframe: February 8th - February 21st  
 
-> Develop a method of data storage and prepare for transmission.
+> Develop a method for user interaction and prepare for transmission through a basic application.
 (Demonstration Video)
   
 ## [[ 3rd Sprint ]] Secure Data Transmission
