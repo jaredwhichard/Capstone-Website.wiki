@@ -1,7 +1,7 @@
 💡 This is our second sprint of the projects implementation. Over the course of the Spring semester, we will have 4 iterative sprints that will help us meet our projects goals of creating a prototype medical device that can ingest vitals, **store them**, and securely transmit them.
 
 # 2nd Sprint Description - App Development
-During this sprint we will be further developing the sensor programs into services that can be accessed through the MediBuddy app. Our sensors are connected to a Raspberry Pi and in [[ Sprint 1 ]] we got them to print data to a terminal. This is the information that want to capture but it can be refined for users through a visual interface. This app will use the sensor programs as individual services to be called on and visualized. For visualization we are using a 7" touch screen.
+During this sprint we will be further developing the sensor programs into services that can be accessed through the MediBuddy app. Our sensors are connected to a Raspberry Pi and in our [[ 1st Sprint ]] we got them to print data to a terminal. This is the information that want to capture but it can be refined for users through a visual interface. This app will use the sensor programs as individual services to be called on and visualized. For visualization we are using a 7" touch screen.
 ***
 * [Milestone](https://github.com/jaredwhichard/Capstone-Website/milestone/4) 
   * [ Push Existing Code to repo ](https://github.com/jaredwhichard/Capstone-Website/issues/51) 
