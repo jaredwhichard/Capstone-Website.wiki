@@ -12,7 +12,7 @@ During this sprint we will be further developing the sensor programs into servic
   * [ Create Basic Service link for SP02 ](https://github.com/jaredwhichard/Capstone-Website/issues/56)
   * [ Create Basic Service link for Temperature ](https://github.com/jaredwhichard/Capstone-Website/issues/57)
 * Documentation
-  * [[ To Be Identified Upon Creation ]]
+  * [[ Programing the Kivy Application ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ Sprint Reflection and Chronological Journal  ]]
