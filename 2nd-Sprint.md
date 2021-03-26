@@ -21,3 +21,5 @@ During this sprint we will be further developing the sensor programs into servic
 ***
 ### References
 While diving into Kivy we have found Codemy.com's YouTube playlist on the subject to be a great resource. Much thanks to them for putting together a high quality free course. [Python GUI's With Kivy](https://youtube.com/playlist?list=PLCC34OHNcOtpz7PJQ7Tv7hqFBP_xDDjqg)
+
+Doug Barnells adaption of the MAX10102 sensor code continues to be a huge asset to us as there is just a degree of computation to interpret data from the sensor that we are thankful we don't need to develop. Their GitHub repository on the subject can be found here: [max30102](https://github.com/doug-burrell/max30102)
