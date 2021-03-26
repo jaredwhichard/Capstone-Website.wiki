@@ -12,3 +12,12 @@ File > Settings > (_Project Name_) > Project Interpreter
 * kivy-deps.sdl2
 * kivy-deps.glew
 * Kivy
+
+## Kivy set up
+Kivy was pretty hard to set up as it doesn't have a built in executable. There were a lot of parts that didn't want to work together such as what version of Python you were using (3.7.8 worked best for us) and what software (Pycharm for us) you were using.
+
+##Kivy Coding
+Next was learning what Kivy wanted for inputs which was not as bad because it is just python. We were able to find a bunch of free YouTube tutorials that were very helpful along the way.
+
+
+
