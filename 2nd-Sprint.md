@@ -14,7 +14,6 @@ During this sprint we will be further developing the sensor programs into servic
 * Documentation
   * [[ Programmer Consultation Notes  ]]
   * [[ Programing the Kivy Application ]]
-  * [[ To Be Identified Upon Creation ]]
   * [[ Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
 
