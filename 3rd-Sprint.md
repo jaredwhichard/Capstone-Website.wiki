@@ -13,7 +13,7 @@ During this sprint, we will be developing a method to securely transmit our data
   * [[  ]] 
   * [[  ]]
 * Documentation
-  * [[ To Be Identified Upon Creation ]]
+  * [[ Wiring Both Sensors to the Pi ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ Sprint Reflection and Chronological Journal  ]]
