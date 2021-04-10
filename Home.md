@@ -36,28 +36,28 @@ This is our capstones wiki page that will be evolving with our project throughou
 # [Capstone Implementation](https://github.com/jaredwhichard/Capstone-Website/projects/1) (CCC-412)
 ### Dates are subject to change
 ## [[ 1st Sprint ]] Testing Device Preparation
-Timeframe: January 25th- February 7th   
+Timeframe: Febuary 1st- February 25th   
 
 > Establish the physical prototype and associated code. Collect 2 forms of physiological vitals using our own code.
 (Demonstration Video)
 * [[ MAX30102 on Raspberry Pi Setup ]]  
 
 ## [[ 2nd Sprint ]] App Development
-Timeframe: February 8th - February 21st  
+Timeframe: March 1st - March 18th  
 
 > Develop a method for user interaction and prepare for transmission through a basic application.
 (Demonstration Video)
   
-## [[ 3rd Sprint ]] Secure Data Transmission
-Timeframe: February 22nd - March 7th  
+## [[ 3rd Sprint ]] Continued App Development
+Timeframe: March 22nd - April 8th  
 
-> Develop a method of secure and efficient transmission and integrate with collection.
+> Continue to develop a method for user interaction with the sensors.
 (Demonstration Video)
   
-## [[ 4th Sprint ]] Reiterative TroubleShooting & Testing
-Timeframe: March 8th- March 21st
+## [[ 4th Sprint ]] Secure Data Transmission 
+Timeframe: April 12th- April 29th
 
-> Fix outstanding issues, test functionality, and improve.
+> Develop a method of secure and efficient transmission and integrate with collection.
 (Demonstration Video)  
 
 
