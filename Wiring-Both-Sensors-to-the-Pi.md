@@ -16,6 +16,8 @@ We have been using different configurations to set up our wiring and plan on usi
 ## Raspberry Pi GPIO Pin Layout
 
 <img src="https://user-images.githubusercontent.com/47866693/114281523-d2b08180-9a0c-11eb-8d2a-b8143a3ff2f0.png" width="400" />
+
+
 From the official [Raspberry Pi Documentation](https://www.raspberrypi.org/documentation/usage/gpio/) 
 ## Raspberry Pi to Breadboard
 ### Dependencies
