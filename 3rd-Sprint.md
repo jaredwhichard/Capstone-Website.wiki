@@ -14,7 +14,7 @@ During this sprint, we will be developing a method to securely transmit our data
   * [[  ]]
 * Documentation
   * [[ Wiring Both Sensors to the Pi ]]
-  * [[ To Be Identified Upon Creation ]]
+  * [[ SP02 Finger Clip ]]
   * [[ To Be Identified Upon Creation ]]
   * [[ Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
