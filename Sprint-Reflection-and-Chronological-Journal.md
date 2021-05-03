@@ -82,11 +82,14 @@ Jared Week 8- We were not able to meet for our regular weekly meeting this week 
 ***
 
 ## 4th Sprint Overview
-> 🗨️
+> 🗨️ During this sprint we focused on wrapping things up and shifting gears from the implementation of a GUI, to finding a simple solution to transmit data.
 ### Task Completion & Accompanying Documentation
 * 
 ### Difficulties Encountered
-💢
+💢 GUI and application are incomplete.
 ### Reflection
-👍 
+👍 As we wrap up our final sprint there is a lot that I've learned and a lot that I look forward to learning. This project gave me a glimpse at what I might expect to see leading a development project and I feel the most satisfied with those types of takeaways. There were so many aspects to this project that I took for granted at its inception. For example, collaborative coding quickly became one of our most time-consuming aspects of the project. We began working only while we had an opportunity to work together in person. This method was great for working on the physical aspects of the MediBuddy, but quickly became impractical when we began creating the application. We were able to get lessons in collaborative programming using branches and other good practices to work remotely. 
+Through the process of deciding on sensors and equipment needed for the project, I was able to improve my item acquisition skills. We needed to identify the strengths and weaknesses of different types of sensors on a budget and ensure that we had all of the required dependencies before team meetings.
+Sprint 3 felt like our biggest curveball. We pivoted our needs at the end of Sprint 1 when we realized that local data storage was not worth an entire sprint. Instead, we focused on previous comments about the user interface. Our solution turned out to be an overextension of our abilities and time. We realized during Sprint 2 that we would need to continue working on App Development through Sprint 3, however, a variety of roadblocks slowed us from the beginning and we barely got working on Sprint 3. 
+ 
 
