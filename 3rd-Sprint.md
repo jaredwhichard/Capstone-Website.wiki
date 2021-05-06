@@ -15,6 +15,6 @@ During this sprint, we will be developing a method to securely transmit our data
 * Documentation
   * [[ Wiring Both Sensors to the Pi ]]
   * [[ SP02 Finger Clip ]]
-  * [[ Infrared Temperature Sensor Configuration ]]
+
   * [[ Sprint Reflection and Chronological Journal  ]]
   * [[ Sprint 1 Demo ]] Video link upon completion
